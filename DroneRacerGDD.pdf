@@ -1,0 +1,634 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R] /Count 5 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 4722 >>
+stream
+0.39 0.45 0.55 rg
+BT /F1 8 Tf 210 32 Td (Mateo Fabbri  -  Moviles-TP2  -  Page 1) Tj ET
+0.06 0.09 0.16 rg
+54 652 504 84 re f
+0.22 0.74 0.97 rg
+BT /F2 9.5 Tf 72 714 Td (GAME DESIGN DOCUMENT) Tj ET
+1 1 1 rg
+BT /F2 22 Tf 72 686 Td (DRONE RACER) Tj ET
+0.80 0.84 0.88 rg
+BT /F1 10 Tf 72 667 Td (3D Cyber-Arcade Mobile Drone Flight & Ring-Navigation Game) Tj ET
+0.06 0.09 0.16 rg
+54 614 504 22 re f
+1 1 1 rg
+BT /F2 8.8 Tf 62 621 Td (Project Field) Tj ET
+BT /F2 8.8 Tf 222 621 Td (Specification) Tj ET
+0.80 0.84 0.88 RG 0.5 w
+54 590.0 m 558 590.0 l S
+0.06 0.09 0.16 rg
+BT /F2 8.8 Tf 62 599.2 Td (Game Title) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 222 599.2 Td (DroneRacer) Tj ET
+0.97 0.98 0.99 rg
+54 566.0 504 24.0 re f
+0.80 0.84 0.88 RG 0.5 w
+54 566.0 m 558 566.0 l S
+0.06 0.09 0.16 rg
+BT /F2 8.8 Tf 62 575.2 Td (Developer / Author) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 222 575.2 Td (Mateo Fabbri \(TopoFabbri\)) Tj ET
+0.80 0.84 0.88 RG 0.5 w
+54 542.0 m 558 542.0 l S
+0.06 0.09 0.16 rg
+BT /F2 8.8 Tf 62 551.2 Td (Repository) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 222 551.2 Td (TopoFabbri/Moviles-TP2) Tj ET
+0.97 0.98 0.99 rg
+54 518.0 504 24.0 re f
+0.80 0.84 0.88 RG 0.5 w
+54 518.0 m 558 518.0 l S
+0.06 0.09 0.16 rg
+BT /F2 8.8 Tf 62 527.2 Td (Target Platform) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 222 527.2 Td (Android \(Google Play Store distribution\)) Tj ET
+0.80 0.84 0.88 RG 0.5 w
+54 494.0 m 558 494.0 l S
+0.06 0.09 0.16 rg
+BT /F2 8.8 Tf 62 503.2 Td (Engine & Language) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 222 503.2 Td (Unity \(C#\) with Custom Android AAR Plugin \(Java/Kotlin Gradle module\)) Tj ET
+0.97 0.98 0.99 rg
+54 470.0 504 24.0 re f
+0.80 0.84 0.88 RG 0.5 w
+54 470.0 m 558 470.0 l S
+0.06 0.09 0.16 rg
+BT /F2 8.8 Tf 62 479.2 Td (Genre) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 222 479.2 Td (3D Cyber-Arcade Flight / Precision Ring Racer) Tj ET
+0.80 0.84 0.88 RG 0.5 w
+54 434.0 m 558 434.0 l S
+0.06 0.09 0.16 rg
+BT /F2 8.8 Tf 62 455.2 Td (Camera & Orientation) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 222 455.2 Td (Third-Person Chase Perspective - Landscape Mobile Orientation with) Tj ET
+BT /F1 8.8 Tf 222 443.2 Td (SafeArea support) Tj ET
+0.05 0.45 0.56 rg
+BT /F2 12.5 Tf 54 406.0 Td (01) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 12.5 Tf 78 406.0 Td (HIGH CONCEPT & GAME OVERVIEW) Tj ET
+0.05 0.45 0.56 RG 1.2 w
+54 401.0 m 558 401.0 l S
+0.20 0.25 0.33 rg
+BT /F1 9.5 Tf 54 389.0 Td (DroneRacer is a 3D cyber-arcade mobile racing and precision flight game built for Android.) Tj ET
+BT /F1 9.5 Tf 54 375.7 Td (Players pilot an agile quadcopter drone through aerial courses populated with target rings and) Tj ET
+BT /F1 9.5 Tf 54 362.4 Td (environmental obstacles, leveraging native mobile motion sensors \(accelerometer/gyroscope\)) Tj ET
+BT /F1 9.5 Tf 54 349.1 Td (alongside responsive touch controls. The experience blends immediate arcade pick-up-and-play) Tj ET
+BT /F1 9.5 Tf 54 335.8 Td (responsiveness with progressive upgrade stats, level-based progression, and full Google Play) Tj ET
+BT /F1 9.5 Tf 54 322.5 Td (Games Services integration.) Tj ET
+0.93 0.99 1.00 rg
+54 185.19999999999993 504 120.0 re f
+0.05 0.45 0.56 rg
+54 185.19999999999993 3.5 120.0 re f
+BT /F2 9.8 Tf 66 291.2 Td (Core Design Pillars) Tj ET
+0.06 0.09 0.16 rg
+BT /F1 9.2 Tf 66 277.2 Td (* Tactile Mobile Flight: Dual-input support combining calibrated device tilt) Tj ET
+BT /F1 9.2 Tf 66 264.2 Td (\(accelerometer/gyroscope\) with on-screen touch controls and haptic vibration feedback.) Tj ET
+BT /F1 9.2 Tf 66 251.2 Td (* Cyber-Arcade Visual Identity: Stylized 3D drone model with animated rotors, procedural) Tj ET
+BT /F1 9.2 Tf 66 238.2 Td (tilt/hover motion, pooled VFX bursts, and distinct level skyboxes.) Tj ET
+BT /F1 9.2 Tf 66 225.2 Td (* Session-Based Progression & Live Services: Structured multi-level progression backed) Tj ET
+BT /F1 9.2 Tf 66 212.2 Td (by upgradeable drone stats, Google Play Leaderboards, Cloud Save, Unity Analytics, and) Tj ET
+BT /F1 9.2 Tf 66 199.2 Td (non-intrusive monetization.) Tj ET
+0.05 0.45 0.56 rg
+BT /F2 12.5 Tf 54 159.19999999999993 Td (02) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 12.5 Tf 78 159.19999999999993 Td (CORE GAMEPLAY LOOP & MECHANICS) Tj ET
+0.05 0.45 0.56 RG 1.2 w
+54 154.19999999999993 m 558 154.19999999999993 l S
+0.05 0.45 0.56 rg
+BT /F2 10.5 Tf 54 130.19999999999993 Td (2.1 Gameplay Loop) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 9.5 Tf 62 118.2 Td (-  1. Pre-Flight & Setup: ) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.5 Tf 185.5 118.2 Td (Player selects an unlocked stage from the Level Selector, reviews) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.5 Tf 72 105.1 Td (target objectives, or spends earned currency in the Store to upgrade drone handling and) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.5 Tf 72 92.0 Td (performance stats.) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 5981 >>
+stream
+0.39 0.45 0.55 rg
+BT /F1 8 Tf 395 756 Td (DRONE RACER  |  GAME DESIGN DOCUMENT) Tj ET
+BT /F1 8 Tf 210 32 Td (Mateo Fabbri  -  Moviles-TP2  -  Page 2) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 9.5 Tf 62 722.0 Td (-  2. Active Flight & Ring Navigation: ) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.5 Tf 247.2 722.0 Td (Player pilots the drone forward through an aerial) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.5 Tf 72 708.9 Td (course, steering through target rings \(Targets\) to accumulate score while avoiding terrain,) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.5 Tf 72 695.8 Td (floors, and static/dynamic obstacles.) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 9.5 Tf 62 680.7 Td (-  3. Collision & Risk Management: ) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.5 Tf 228.2 680.7 Td (Precise collider tuning \(scaled to 60% of visual mesh) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.5 Tf 72 667.6 Td (bounds for fair arcade forgiveness\) rewards tight maneuvers, while hard impacts trigger) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.5 Tf 72 654.5 Td (collision states and haptic feedback.) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 9.5 Tf 62 639.4 Td (-  4. Stage Completion & Rewards: ) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.5 Tf 223.5 639.4 Td (Clearing the course transitions into the Level Finished) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.5 Tf 72 626.3 Td (state, recording completion time/score, submitting results to Google Play Leaderboards,) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.5 Tf 72 613.2 Td (syncing save data, and unlocking subsequent levels.) Tj ET
+0.05 0.45 0.56 rg
+BT /F2 10.5 Tf 54 586.0999999999998 Td (2.2 Modular Flight Physics & Drone Systems) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.5 Tf 54 574.1 Td (Drone movement is decoupled into specialized flight modules coordinated by DroneController,) Tj ET
+BT /F1 9.5 Tf 54 560.8 Td (allowing independent tuning of responsiveness and upgrade modifiers:) Tj ET
+0.06 0.09 0.16 rg
+54 521.4999999999999 504 22 re f
+1 1 1 rg
+BT /F2 8.8 Tf 62 528.4999999999999 Td (Module / Controller) Tj ET
+BT /F2 8.8 Tf 237 528.4999999999999 Td (Responsibility in Gameplay) Tj ET
+0.80 0.84 0.88 RG 0.5 w
+54 485.4999999999999 m 558 485.4999999999999 l S
+0.06 0.09 0.16 rg
+BT /F2 8.8 Tf 62 506.7 Td (DroneController) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 237 506.7 Td (Central coordinator linking input state, active stat upgrades, and) Tj ET
+BT /F1 8.8 Tf 237 494.7 Td (modular physics components.) Tj ET
+0.97 0.98 0.99 rg
+54 449.4999999999999 504 36.0 re f
+0.80 0.84 0.88 RG 0.5 w
+54 449.4999999999999 m 558 449.4999999999999 l S
+0.06 0.09 0.16 rg
+BT /F2 8.8 Tf 62 470.7 Td (MoveModule & VelocityModule) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 237 470.7 Td (Handles forward thrust, directional acceleration, speed clamping, and) Tj ET
+BT /F1 8.8 Tf 237 458.7 Td (Control-stat responsiveness scaling.) Tj ET
+0.80 0.84 0.88 RG 0.5 w
+54 413.4999999999999 m 558 413.4999999999999 l S
+0.06 0.09 0.16 rg
+BT /F2 8.8 Tf 62 434.7 Td (RotationModule) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 237 434.7 Td (Manages pitch, yaw, and roll angular interpolation aligned with) Tj ET
+BT /F1 8.8 Tf 237 422.7 Td (player steering inputs.) Tj ET
+0.97 0.98 0.99 rg
+54 377.4999999999999 504 36.0 re f
+0.80 0.84 0.88 RG 0.5 w
+54 377.4999999999999 m 558 377.4999999999999 l S
+0.06 0.09 0.16 rg
+BT /F2 8.8 Tf 62 398.7 Td (GravityModule) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 237 398.7 Td (Applies customizable downward force and lift compensation to maintain) Tj ET
+BT /F1 8.8 Tf 237 386.7 Td (arcade flight feel.) Tj ET
+0.80 0.84 0.88 RG 0.5 w
+54 341.4999999999999 m 558 341.4999999999999 l S
+0.06 0.09 0.16 rg
+BT /F2 8.8 Tf 62 362.7 Td (DroneProceduralMotion) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 237 362.7 Td (Drives visual banking, subtle hover oscillation, and rotor spin) Tj ET
+BT /F1 8.8 Tf 237 350.7 Td (animations independent of physics colliders.) Tj ET
+0.97 0.98 0.99 rg
+54 305.4999999999999 504 36.0 re f
+0.80 0.84 0.88 RG 0.5 w
+54 305.4999999999999 m 558 305.4999999999999 l S
+0.06 0.09 0.16 rg
+BT /F2 8.8 Tf 62 326.7 Td (DroneCollisionController) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 237 326.7 Td (Detects obstacle and boundary impacts, prevents high-speed physics) Tj ET
+BT /F1 8.8 Tf 237 314.7 Td (tunneling, and triggers Game Over or feedback events.) Tj ET
+0.05 0.45 0.56 rg
+BT /F2 10.5 Tf 54 283.4999999999999 Td (2.3 Controls & Mobile Hardware Integration) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 9.5 Tf 62 271.5 Td (-  Accelerometer & Gyroscope Input: ) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.5 Tf 233.0 271.5 Td (AccelerometerHandler and UIGyroController read device) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.5 Tf 72 258.4 Td (tilt vectors with calibration support and visual gyro alignment feedback on the HUD.) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 9.5 Tf 62 243.3 Td (-  Touch & Action Input: ) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.5 Tf 180.8 243.3 Td (Unity Input System and InputListener support touch-based steering,) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.5 Tf 72 230.2 Td (boost/throttle inputs, and global UI button listeners via InputSystem_Actions.) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 9.5 Tf 62 215.1 Td (-  Haptic Feedback: ) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.5 Tf 157.0 215.1 Td (AndroidVibrator triggers native Android vibration pulses upon ring) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.5 Tf 72 202.0 Td (collection, UI interactions, and obstacle collisions.) Tj ET
+0.05 0.45 0.56 rg
+BT /F2 12.5 Tf 54 168.8999999999999 Td (03) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 12.5 Tf 78 168.8999999999999 Td (LEVELS, SCENES & PROGRESSION) Tj ET
+0.05 0.45 0.56 RG 1.2 w
+54 163.8999999999999 m 558 163.8999999999999 l S
+0.20 0.25 0.33 rg
+BT /F1 9.5 Tf 54 151.9 Td (The game features a dedicated Main Menu scene, an onboarding tutorial stage, and four main) Tj ET
+BT /F1 9.5 Tf 54 138.6 Td (playable levels with distinct lighting and skybox themes.) Tj ET
+0.06 0.09 0.16 rg
+54 99.29999999999988 504 22 re f
+1 1 1 rg
+BT /F2 8.8 Tf 62 106.29999999999988 Td (Scene Name) Tj ET
+BT /F2 8.8 Tf 162 106.29999999999988 Td (Role & Gameplay Focus) Tj ET
+BT /F2 8.8 Tf 397 106.29999999999988 Td (Key Systems Active) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 6232 >>
+stream
+0.39 0.45 0.55 rg
+BT /F1 8 Tf 395 756 Td (DRONE RACER  |  GAME DESIGN DOCUMENT) Tj ET
+BT /F1 8 Tf 210 32 Td (Mateo Fabbri  -  Moviles-TP2  -  Page 3) Tj ET
+0.06 0.09 0.16 rg
+54 700 504 22 re f
+1 1 1 rg
+BT /F2 8.8 Tf 62 707 Td (Scene Name) Tj ET
+BT /F2 8.8 Tf 162 707 Td (Role & Gameplay Focus) Tj ET
+BT /F2 8.8 Tf 397 707 Td (Key Systems Active) Tj ET
+0.80 0.84 0.88 RG 0.5 w
+54 652.0 m 558 652.0 l S
+0.06 0.09 0.16 rg
+BT /F2 8.8 Tf 62 685.2 Td (MainMenu) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 162 685.2 Td (Entry hub featuring Play, Level Selector, Store,) Tj ET
+BT /F1 8.8 Tf 162 673.2 Td (Graphics Settings, Play Services, and Diagnostic) Tj ET
+BT /F1 8.8 Tf 162 661.2 Td (Logger access.) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 397 685.2 Td (MainMenu, StoreMenuController,) Tj ET
+BT /F1 8.8 Tf 397 673.2 Td (GraphicsMenuController,) Tj ET
+BT /F1 8.8 Tf 397 661.2 Td (PlayServicesMenuController) Tj ET
+0.97 0.98 0.99 rg
+54 604.0 504 48.0 re f
+0.80 0.84 0.88 RG 0.5 w
+54 604.0 m 558 604.0 l S
+0.06 0.09 0.16 rg
+BT /F2 8.8 Tf 62 637.2 Td (Level Tutorial) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 162 637.2 Td (Guided onboarding introducing tilt/touch) Tj ET
+BT /F1 8.8 Tf 162 625.2 Td (steering, altitude management, and ring) Tj ET
+BT /F1 8.8 Tf 162 613.2 Td (traversal.) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 397 637.2 Td (TriggerPopup, HUDController,) Tj ET
+BT /F1 8.8 Tf 397 625.2 Td (DroneController) Tj ET
+0.80 0.84 0.88 RG 0.5 w
+54 568.0 m 558 568.0 l S
+0.06 0.09 0.16 rg
+BT /F2 8.8 Tf 62 589.2 Td (Level 1) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 162 589.2 Td (Introductory course with wide ring spacing,) Tj ET
+BT /F1 8.8 Tf 162 577.2 Td (baked lighting, and baseline obstacle layouts.) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 397 589.2 Td (TargetSpawner, LevelManager,) Tj ET
+BT /F1 8.8 Tf 397 577.2 Td (LevelAnalyticsTracker) Tj ET
+0.97 0.98 0.99 rg
+54 520.0 504 48.0 re f
+0.80 0.84 0.88 RG 0.5 w
+54 520.0 m 558 520.0 l S
+0.06 0.09 0.16 rg
+BT /F2 8.8 Tf 62 553.2 Td (Level 2) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 162 553.2 Td (Intermediate course introducing tighter) Tj ET
+BT /F1 8.8 Tf 162 541.2 Td (elevation transitions and denser obstacle) Tj ET
+BT /F1 8.8 Tf 162 529.2 Td (placement.) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 397 553.2 Td (TargetCullingController,) Tj ET
+BT /F1 8.8 Tf 397 541.2 Td (GameFeelDirector, VfxPoolService) Tj ET
+0.80 0.84 0.88 RG 0.5 w
+54 484.0 m 558 484.0 l S
+0.06 0.09 0.16 rg
+BT /F2 8.8 Tf 62 505.2 Td (Level 3) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 162 505.2 Td (Advanced course requiring sustained speed) Tj ET
+BT /F1 8.8 Tf 162 493.2 Td (control and rapid lateral corrections.) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 397 505.2 Td (GOPool, ObstacleScore,) Tj ET
+BT /F1 8.8 Tf 397 493.2 Td (AndroidVibrator) Tj ET
+0.97 0.98 0.99 rg
+54 436.0 504 48.0 re f
+0.80 0.84 0.88 RG 0.5 w
+54 436.0 m 558 436.0 l S
+0.06 0.09 0.16 rg
+BT /F2 8.8 Tf 62 469.2 Td (Level 4) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 162 469.2 Td (Capstone challenge combining high-speed ring) Tj ET
+BT /F1 8.8 Tf 162 457.2 Td (sequences, narrow gates, and peak obstacle) Tj ET
+BT /F1 8.8 Tf 162 445.2 Td (density.) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 397 469.2 Td (Full gameplay suite + Leaderboard) Tj ET
+BT /F1 8.8 Tf 397 457.2 Td (score submission) Tj ET
+0.05 0.45 0.56 rg
+BT /F2 10.5 Tf 54 414.0 Td (3.1 Store & Drone Upgrades) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.5 Tf 54 402.0 Td (Through StoreMenuController and persistent GameSave data, players can invest earned progression) Tj ET
+BT /F1 9.5 Tf 54 388.7 Td (currency into upgrading their drone. Notably, the upgrade model includes a dedicated Control) Tj ET
+BT /F1 9.5 Tf 54 375.4 Td (stat that directly interfaces with VelocityModule to tighten handling and lateral responsiveness) Tj ET
+BT /F1 9.5 Tf 54 362.1 Td (during high-speed runs.) Tj ET
+0.05 0.45 0.56 rg
+BT /F2 12.5 Tf 54 326.79999999999995 Td (04) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 12.5 Tf 78 326.79999999999995 Td (USER INTERFACE, VISUALS & AUDIO) Tj ET
+0.05 0.45 0.56 RG 1.2 w
+54 321.79999999999995 m 558 321.79999999999995 l S
+0.05 0.45 0.56 rg
+BT /F2 10.5 Tf 54 297.79999999999995 Td (4.1 UI Flow & Adaptive Screen Layout) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 9.5 Tf 62 285.8 Td (-  Safe Area Compliance: ) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.5 Tf 180.8 285.8 Td (SafeAreaHandler dynamically adjusts UI anchors symmetrically around) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.5 Tf 72 272.7 Td (device notches, camera cutouts, and rounded corners using Screen.safeArea.) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 9.5 Tf 62 257.6 Td (-  State-Driven Menus: ) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.5 Tf 171.2 257.6 Td (Dedicated controllers for HUDController, PauseMenuController \(with) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.5 Tf 72 244.5 Td (clean Time.timeScale restoration on exit\), GameOverMenuController,) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.5 Tf 72 231.4 Td (LevelFinishedMenuController, and PopupManager.) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 9.5 Tf 62 216.3 Td (-  Graphics & Thermal Management: ) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.5 Tf 223.5 216.3 Td (GraphicsMenuController backed by GraphicsSettingsService) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.5 Tf 72 203.2 Td (and Unity Adaptive Performance dynamically scales rendering resolution to prevent thermal) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.5 Tf 72 190.1 Td (throttling on mobile chipsets.) Tj ET
+0.05 0.45 0.56 rg
+BT /F2 10.5 Tf 54 162.99999999999994 Td (4.2 Visuals, Game Feel & Audio) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 9.5 Tf 62 151.0 Td (-  Cyber-Arcade Aesthetic: ) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.5 Tf 190.2 151.0 Td (Custom cyber-arcade 3D drone chassis with spinning rotors, glowing) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.5 Tf 72 137.9 Td (race rings, crafted floor assets, and per-level skyboxes initialized via SceneLookInitializer) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.5 Tf 72 124.8 Td (and Palette.) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 9.5 Tf 62 109.7 Td (-  Game Feel & VFX: ) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.5 Tf 157.0 109.7 Td (GameFeelDirector and VfxPoolService use easing curves \(Ease.cs\) and) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.5 Tf 72 96.6 Td (pooled particle effects to punctuate ring passes and boosts without runtime garbage) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.5 Tf 72 83.5 Td (collection spikes.) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 6634 >>
+stream
+0.39 0.45 0.55 rg
+BT /F1 8 Tf 395 756 Td (DRONE RACER  |  GAME DESIGN DOCUMENT) Tj ET
+BT /F1 8 Tf 210 32 Td (Mateo Fabbri  -  Moviles-TP2  -  Page 4) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 9.5 Tf 62 722.0 Td (-  Audio Architecture: ) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.5 Tf 171.2 722.0 Td (GameAudioService centralizes SFX playback for ring pickups,) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 9.5 Tf 72 708.9 Td (motor/rotor ambience, UI clicks, and collision cues.) Tj ET
+0.05 0.45 0.56 rg
+BT /F2 12.5 Tf 54 675.8 Td (05) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 12.5 Tf 78 675.8 Td (LIVE SERVICES, MONETIZATION & ANALYTICS) Tj ET
+0.05 0.45 0.56 RG 1.2 w
+54 670.8 m 558 670.8 l S
+0.06 0.09 0.16 rg
+54 636.8 504 22 re f
+1 1 1 rg
+BT /F2 8.8 Tf 62 643.8 Td (Service / Integration) Tj ET
+BT /F2 8.8 Tf 197 643.8 Td (Implementation Details) Tj ET
+BT /F2 8.8 Tf 372 643.8 Td (Gameplay & Business Purpose) Tj ET
+0.80 0.84 0.88 RG 0.5 w
+54 588.8 m 558 588.8 l S
+0.06 0.09 0.16 rg
+BT /F2 8.8 Tf 62 622.0 Td (Google Play Games Services) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 197 622.0 Td (PlayServicesMenuController,) Tj ET
+BT /F1 8.8 Tf 197 610.0 Td (LeaderboardManager, GPGSIds) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 372 622.0 Td (Player authentication, social) Tj ET
+BT /F1 8.8 Tf 372 610.0 Td (leaderboards per level, and) Tj ET
+BT /F1 8.8 Tf 372 598.0 Td (achievement/score tracking.) Tj ET
+0.97 0.98 0.99 rg
+54 540.8 504 48.0 re f
+0.80 0.84 0.88 RG 0.5 w
+54 540.8 m 558 540.8 l S
+0.06 0.09 0.16 rg
+BT /F2 8.8 Tf 62 574.0 Td (Cloud Save System) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 197 574.0 Td (CloudSaveService,) Tj ET
+BT /F1 8.8 Tf 197 562.0 Td (GooglePlayCloudSaveProvider,) Tj ET
+BT /F1 8.8 Tf 197 550.0 Td (CloudSavePopupController) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 372 574.0 Td (Synchronizes local GameSave progress) Tj ET
+BT /F1 8.8 Tf 372 562.0 Td (with Google Play Cloud Save, including) Tj ET
+BT /F1 8.8 Tf 372 550.0 Td (account-switch conflict resolution.) Tj ET
+0.80 0.84 0.88 RG 0.5 w
+54 492.79999999999995 m 558 492.79999999999995 l S
+0.06 0.09 0.16 rg
+BT /F2 8.8 Tf 62 526.0 Td (Advertising \(Unity) Tj ET
+BT /F2 8.8 Tf 62 514.0 Td (LevelPlay\)) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 197 526.0 Td (AdService, LevelPlayAdProvider,) Tj ET
+BT /F1 8.8 Tf 197 514.0 Td (AdUIOverlay) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 372 526.0 Td (Displays interstitial/rewarded mobile) Tj ET
+BT /F1 8.8 Tf 372 514.0 Td (ads between sessions with clean UI) Tj ET
+BT /F1 8.8 Tf 372 502.0 Td (overlay handling.) Tj ET
+0.97 0.98 0.99 rg
+54 444.79999999999995 504 48.0 re f
+0.80 0.84 0.88 RG 0.5 w
+54 444.79999999999995 m 558 444.79999999999995 l S
+0.06 0.09 0.16 rg
+BT /F2 8.8 Tf 62 478.0 Td (In-App Purchases \(No-Ads\)) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 197 478.0 Td (IAPService, IIAPService \(Unity) Tj ET
+BT /F1 8.8 Tf 197 466.0 Td (Purchasing\)) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 372 478.0 Td (Offers a permanent No Ads entitlement) Tj ET
+BT /F1 8.8 Tf 372 466.0 Td (that disables interstitial ad) Tj ET
+BT /F1 8.8 Tf 372 454.0 Td (placements upon purchase or restore.) Tj ET
+0.80 0.84 0.88 RG 0.5 w
+54 384.79999999999995 m 558 384.79999999999995 l S
+0.06 0.09 0.16 rg
+BT /F2 8.8 Tf 62 430.0 Td (Telemetry & Analytics) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 197 430.0 Td (AnalyticsServiceManager,) Tj ET
+BT /F1 8.8 Tf 197 418.0 Td (CompositeAnalyticsProvider,) Tj ET
+BT /F1 8.8 Tf 197 406.0 Td (UnityAnalyticsProvider,) Tj ET
+BT /F1 8.8 Tf 197 394.0 Td (LevelAnalyticsTracker) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 372 430.0 Td (Tracks level starts, completions,) Tj ET
+BT /F1 8.8 Tf 372 418.0 Td (failures, and player progression) Tj ET
+BT /F1 8.8 Tf 372 406.0 Td (funnels across Unity Analytics and) Tj ET
+BT /F1 8.8 Tf 372 394.0 Td (GPGS.) Tj ET
+0.97 0.98 0.99 rg
+54 336.79999999999995 504 48.0 re f
+0.80 0.84 0.88 RG 0.5 w
+54 336.79999999999995 m 558 336.79999999999995 l S
+0.06 0.09 0.16 rg
+BT /F2 8.8 Tf 62 370.0 Td (Native Android Plugin) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 197 370.0 Td (PluginApp \(TopoLogger AAR\) +) Tj ET
+BT /F1 8.8 Tf 197 358.0 Td (DiagnosticLogService &) Tj ET
+BT /F1 8.8 Tf 197 346.0 Td (LoggerMenuController) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 372 370.0 Td (Custom Android library providing native) Tj ET
+BT /F1 8.8 Tf 372 358.0 Td (diagnostic logging, file export, and an) Tj ET
+BT /F1 8.8 Tf 372 346.0 Td (in-app debug console.) Tj ET
+0.05 0.45 0.56 rg
+BT /F2 12.5 Tf 54 308.79999999999995 Td (06) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 12.5 Tf 78 308.79999999999995 Td (TECHNICAL ARCHITECTURE & DESIGN PATTERNS) Tj ET
+0.05 0.45 0.56 RG 1.2 w
+54 303.79999999999995 m 558 303.79999999999995 l S
+0.20 0.25 0.33 rg
+BT /F1 9.5 Tf 54 291.8 Td (The Unity project is structured into decoupled assembly definitions \(Game.asmdef, Tools.asmdef,) Tj ET
+BT /F1 9.5 Tf 54 278.5 Td (and Editor assemblies\) to enforce clean dependency boundaries and fast compilation.) Tj ET
+0.06 0.09 0.16 rg
+54 239.19999999999993 504 22 re f
+1 1 1 rg
+BT /F2 8.8 Tf 62 246.19999999999993 Td (Pattern / System) Tj ET
+BT /F2 8.8 Tf 197 246.19999999999993 Td (Implementation in Codebase) Tj ET
+BT /F2 8.8 Tf 372 246.19999999999993 Td (Architectural Benefit) Tj ET
+0.80 0.84 0.88 RG 0.5 w
+54 191.19999999999993 m 558 191.19999999999993 l S
+0.06 0.09 0.16 rg
+BT /F2 8.8 Tf 62 224.4 Td (Service Locator) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 197 224.4 Td (ServiceProvider) Tj ET
+BT /F1 8.8 Tf 197 212.4 Td (\(Tools/ServiceProvider\)) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 372 224.4 Td (Decouples core services \(Audio, Ads,) Tj ET
+BT /F1 8.8 Tf 372 212.4 Td (IAP, Analytics, Graphics, CloudSave,) Tj ET
+BT /F1 8.8 Tf 372 200.4 Td (Diagnostics\) without rigid singletons.) Tj ET
+0.97 0.98 0.99 rg
+54 143.19999999999993 504 48.0 re f
+0.80 0.84 0.88 RG 0.5 w
+54 143.19999999999993 m 558 143.19999999999993 l S
+0.06 0.09 0.16 rg
+BT /F2 8.8 Tf 62 176.4 Td (Finite State Machine \(FSM\)) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 197 176.4 Td (Tools/FSM & GameManager/GameStates) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 372 176.4 Td (Manages clean lifecycle transitions) Tj ET
+BT /F1 8.8 Tf 372 164.4 Td (across Menu, Playing, Paused,) Tj ET
+BT /F1 8.8 Tf 372 152.4 Td (LevelFinished, and GameOver states.) Tj ET
+0.80 0.84 0.88 RG 0.5 w
+54 95.19999999999993 m 558 95.19999999999993 l S
+0.06 0.09 0.16 rg
+BT /F2 8.8 Tf 62 128.4 Td (Event-Driven Messaging) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 197 128.4 Td (Tools/EventSystem & Game/Events) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 372 128.4 Td (Enables loose coupling between gameplay) Tj ET
+BT /F1 8.8 Tf 372 116.4 Td (triggers, score counters, HUD updates,) Tj ET
+BT /F1 8.8 Tf 372 104.4 Td (and analytics trackers.) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 2155 >>
+stream
+0.39 0.45 0.55 rg
+BT /F1 8 Tf 395 756 Td (DRONE RACER  |  GAME DESIGN DOCUMENT) Tj ET
+BT /F1 8 Tf 210 32 Td (Mateo Fabbri  -  Moviles-TP2  -  Page 5) Tj ET
+0.06 0.09 0.16 rg
+54 700 504 22 re f
+1 1 1 rg
+BT /F2 8.8 Tf 62 707 Td (Pattern / System) Tj ET
+BT /F2 8.8 Tf 197 707 Td (Implementation in Codebase) Tj ET
+BT /F2 8.8 Tf 372 707 Td (Architectural Benefit) Tj ET
+0.97 0.98 0.99 rg
+54 628.0 504 72.0 re f
+0.80 0.84 0.88 RG 0.5 w
+54 628.0 m 558 628.0 l S
+0.06 0.09 0.16 rg
+BT /F2 8.8 Tf 62 685.2 Td (Object Pooling + Weighted) Tj ET
+BT /F2 8.8 Tf 62 673.2 Td (Factory) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 197 685.2 Td (GOPool, Tools/Pool, TargetSpawner,) Tj ET
+BT /F1 8.8 Tf 197 673.2 Td (SpawnPoint) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 372 685.2 Td (Reuses rings, obstacles, and VFX from) Tj ET
+BT /F1 8.8 Tf 372 673.2 Td (pre-warmed pools; supports weighted) Tj ET
+BT /F1 8.8 Tf 372 661.2 Td (random prefab selection, spawn limits,) Tj ET
+BT /F1 8.8 Tf 372 649.2 Td (intervals, and randomized axial) Tj ET
+BT /F1 8.8 Tf 372 637.2 Td (rotation.) Tj ET
+0.80 0.84 0.88 RG 0.5 w
+54 580.0 m 558 580.0 l S
+0.06 0.09 0.16 rg
+BT /F2 8.8 Tf 62 613.2 Td (Provider / Strategy) Tj ET
+BT /F2 8.8 Tf 62 601.2 Td (Pattern) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 197 613.2 Td (IAdService, ICloudSaveProvider,) Tj ET
+BT /F1 8.8 Tf 197 601.2 Td (IAnalyticsProvider,) Tj ET
+BT /F1 8.8 Tf 197 589.2 Td (IGraphicsStorage) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 372 613.2 Td (Allows seamless swapping between) Tj ET
+BT /F1 8.8 Tf 372 601.2 Td (production SDKs \(LevelPlay, GPGS\) and) Tj ET
+BT /F1 8.8 Tf 372 589.2 Td (mock/test providers.) Tj ET
+0.97 0.98 0.99 rg
+54 532.0 504 48.0 re f
+0.80 0.84 0.88 RG 0.5 w
+54 532.0 m 558 532.0 l S
+0.06 0.09 0.16 rg
+BT /F2 8.8 Tf 62 565.2 Td (Performance Optimization) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 197 565.2 Td (TargetCullingController &) Tj ET
+BT /F1 8.8 Tf 197 553.2 Td (OcclusionCullingSetup) Tj ET
+0.20 0.25 0.33 rg
+BT /F1 8.8 Tf 372 565.2 Td (Culls distant targets and configures) Tj ET
+BT /F1 8.8 Tf 372 553.2 Td (static occlusion culling to sustain) Tj ET
+BT /F1 8.8 Tf 372 541.2 Td (stable mobile frame rates.) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 13 0 R >>
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000142 00000 n 
+0000000239 00000 n 
+0000000341 00000 n 
+0000005115 00000 n 
+0000005251 00000 n 
+0000011284 00000 n 
+0000011420 00000 n 
+0000017704 00000 n 
+0000017841 00000 n 
+0000024528 00000 n 
+0000024666 00000 n 
+0000026874 00000 n 
+trailer
+<< /Size 15 /Root 1 0 R >>
+startxref
+27012
+%%EOF

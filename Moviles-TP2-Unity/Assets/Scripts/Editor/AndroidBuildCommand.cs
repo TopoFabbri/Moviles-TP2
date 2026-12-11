@@ -11,8 +11,18 @@ namespace Editor
     {
         public static void BuildAab()
         {
+            BuildFromArgs("Builds/DroneRacer.aab", buildAppBundle: true);
+        }
+
+        public static void BuildApk()
+        {
+            BuildFromArgs("Builds/DroneRacer.apk", buildAppBundle: false);
+        }
+
+        private static void BuildFromArgs(string defaultOutputPath, bool buildAppBundle)
+        {
             var args = Environment.GetCommandLineArgs();
-            string outputPath = "Builds/DroneRacer.aab";
+            string outputPath = defaultOutputPath;
             string ksPass = Environment.GetEnvironmentVariable("UNITY_KEYSTORE_PASSWORD");
             string kaPass = Environment.GetEnvironmentVariable("UNITY_KEYALIAS_PASSWORD");
 
@@ -23,7 +33,7 @@ namespace Editor
                 else if (args[i] == "-androidKeyaliasPass" && string.IsNullOrEmpty(kaPass)) kaPass = args[i + 1];
             }
 
-            BuildAabCore(outputPath, ksPass, kaPass);
+            BuildAndroidCore(outputPath, ksPass, kaPass, buildAppBundle);
         }
 
         [CliCommand("build_aab", "Build signed Android App Bundle (.aab)")]
@@ -49,11 +59,11 @@ namespace Editor
                 ? keyaliasPass
                 : Environment.GetEnvironmentVariable("UNITY_KEYALIAS_PASSWORD");
 
-            BuildAabCore(output, ksPass, kaPass);
+            BuildAndroidCore(output, ksPass, kaPass, buildAppBundle: true);
             return $"Built {output} (version {PlayerSettings.bundleVersion}, versionCode {PlayerSettings.Android.bundleVersionCode})";
         }
 
-        private static void BuildAabCore(string outputPath, string ksPass, string kaPass)
+        private static void BuildAndroidCore(string outputPath, string ksPass, string kaPass, bool buildAppBundle)
         {
             if (string.IsNullOrEmpty(kaPass)) kaPass = ksPass;
             if (string.IsNullOrEmpty(ksPass))
@@ -73,7 +83,7 @@ namespace Editor
                 Directory.CreateDirectory(dir);
             }
 
-            EditorUserBuildSettings.buildAppBundle = true;
+            EditorUserBuildSettings.buildAppBundle = buildAppBundle;
 
             string[] scenes = EditorBuildSettings.scenes
                 .Where(s => s.enabled)

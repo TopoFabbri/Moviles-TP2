@@ -1,9 +1,7 @@
 ﻿
 using GooglePlayGames;
 using Tools.ServiceProvider;
-#if UNITY_ANDROID
 using Game.World.GameManager;
-#endif
 
 namespace Game.World.UI
 {

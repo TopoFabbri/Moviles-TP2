@@ -81,6 +81,7 @@ namespace Game.World.IAP
 
         private static bool CheckTesterAccount()
         {
+#if UNITY_ANDROID
             try
             {
                 if (PlayGamesPlatform.Instance != null && PlayGamesPlatform.Instance.IsAuthenticated())
@@ -99,6 +100,7 @@ namespace Game.World.IAP
             {
                 Debug.LogWarning($"[IAPService] Tester account check failed: {ex.Message}");
             }
+#endif
 
             return false;
         }
